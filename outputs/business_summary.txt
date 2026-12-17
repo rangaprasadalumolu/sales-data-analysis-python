@@ -1,0 +1,10 @@
+SALES DATA ANALYSIS - BUSINESS SUMMARY
+======================================
+Total Revenue:       9,783,264.50
+Total Orders:        300
+Units Sold:          901
+Average Order Value: 32,610.88
+
+Top Product by Revenue: Laptop
+Top Region by Revenue:  West
+Top Category by Revenue:Electronics
